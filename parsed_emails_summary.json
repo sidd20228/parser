@@ -1,0 +1,48 @@
+{
+  "generated_at": "2026-07-30T04:29:16.793130+00:00",
+  "source_zip": "edrm-enron-v2_arnold-j_xml.zip",
+  "total_emails": 10075,
+  "parse_errors": 0,
+  "elapsed_seconds": 10.31,
+  "emails_per_second": 976.9,
+  "field_fill_rates": {
+    "from_name": 0.672,
+    "from_email": 0.0303,
+    "to_nonempty": 0.5279,
+    "cc_nonempty": 0.0286,
+    "subject_nonempty": 0.7709,
+    "date_epoch": 1.0,
+    "message_id": 1.0,
+    "x_zlid": 0.9204,
+    "x_folder": 0.9204,
+    "body_nonempty": 0.6097,
+    "has_attachments": 0.0,
+    "parse_success": 1.0
+  },
+  "date_range": {
+    "earliest": "1980-01-01",
+    "latest": "2002-11-30"
+  },
+  "subject_stats": {
+    "empty": 2308,
+    "reply_re": 2962,
+    "forward_fw": 156
+  },
+  "attachment_stats": {
+    "total_attachments": 0,
+    "emails_with_attachments": 0,
+    "top_content_types": {}
+  },
+  "top_folders": {
+    "All documents": 2828,
+    "Discussion threads": 1468,
+    "Calendar": 1354,
+    "Sent": 1215,
+    "sent mail": 1209,
+    "Sent Items": 845,
+    "(none)": 802,
+    "Notes inbox": 93,
+    "Deleted Items": 71,
+    "Drafts": 20
+  }
+}

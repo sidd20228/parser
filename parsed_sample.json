@@ -1,0 +1,933 @@
+[
+  {
+    "_source_zip": "edrm-enron-v2_arnold-j_xml.zip",
+    "_source_file": "native_000/3.19522.IRZJ3NEJRXASWDTDYSMCEYWRXMNHFNNVA.eml",
+    "_parse_error": "",
+    "message_id": "00000000F9FC6764E57EAC47838669ABFC56934A441D2100@PMZL01",
+    "from_": {
+      "display_name": "John Arnold",
+      "email": ""
+    },
+    "to": [
+      {
+        "display_name": "Barksdale  Melanie R.",
+        "email": "mbarksda@ems.jsc.nasa.gov"
+      }
+    ],
+    "cc": [],
+    "bcc": [],
+    "reply_to": [],
+    "subject": "RE: (no subject)",
+    "date": {
+      "raw": "Sun, 08 Oct 2000 07:01:00 -0700",
+      "iso8601": "2000-10-08T07:01:00-07:00",
+      "epoch": 971013660
+    },
+    "in_reply_to": "",
+    "references": [],
+    "x_zlid": "zl-edrm-enron-v2-arnold-j-10060.eml",
+    "x_folder": "sent mail",
+    "x_filename": "Jarnold.nsf",
+    "x_sdoc": "1070592",
+    "content_type": "text/plain",
+    "attachments": [],
+    "body_plain": "Please call me at 713 557 3330",
+    "body_html_text": "",
+    "from_email": "",
+    "from_name": "John Arnold",
+    "to_emails": [
+      "mbarksda@ems.jsc.nasa.gov"
+    ],
+    "to_names": [
+      "Barksdale  Melanie R."
+    ],
+    "cc_emails": [],
+    "date_human": "2000-10-08 14:01:00 UTC",
+    "attachment_count": 0,
+    "body_length": 30
+  },
+  {
+    "_source_zip": "edrm-enron-v2_arnold-j_xml.zip",
+    "_source_file": "native_000/3.19523.HZVPQLYUGGYSGXMSMXPQPS3WMKL42LTPA.eml",
+    "_parse_error": "",
+    "message_id": "00000000F9FC6764E57EAC47838669ABFC56934AC41E2100@PMZL01",
+    "from_": {
+      "display_name": "John Arnold",
+      "email": ""
+    },
+    "to": [
+      {
+        "display_name": "Jennifer Fraser",
+        "email": ""
+      }
+    ],
+    "cc": [],
+    "bcc": [],
+    "reply_to": [],
+    "subject": "Re:",
+    "date": {
+      "raw": "Wed, 04 Oct 2000 09:04:00 -0700",
+      "iso8601": "2000-10-04T09:04:00-07:00",
+      "epoch": 970675440
+    },
+    "in_reply_to": "",
+    "references": [],
+    "x_zlid": "zl-edrm-enron-v2-arnold-j-10061.eml",
+    "x_folder": "sent mail",
+    "x_filename": "Jarnold.nsf",
+    "x_sdoc": "1070604",
+    "content_type": "text/plain",
+    "attachments": [],
+    "body_plain": "Premonition?\r\n\r\n\r\n \r\n \r\n \r\n From: Jennifer Fraser 10/04/2000 03:01 PM\r\n \r\n\r\n\n\r\n\r\nthis could be you\r\n\r\nBritish Trader Sentenced to Prison \r\n\r\n By Jill Lawless\r\n Associated Press Writer\r\n Tuesday, Oct. 3, 2000; 2:07 p.m. EDT\r\n\r\n LONDON \u0001)\u0001) A futures trader who bet the wrong way on U.S.\r\n unemployment figures, and destroyed a company in 92 \r\nminutes, was\r\n sentenced Tuesday to more than three years in jail. \r\n\r\n \"The position got worse and he was just numb,\" a defense \r\nattorney said,\r\n comparing the debacle to a bad night at a roulette wheel. \r\n\r\n Stephen Humphries, 25, formerly a trader at Sussex Futures \r\nLtd., sank\r\n the company with losses of $1.1 million. \r\n\r\n \"During that afternoon of Friday, Aug. 6, 1999, during a \r\nperiod of one\r\n hour, 32 minutes, the company's hard-earned reputation and \r\nvalue was\r\n destroyed at a stroke ... by the fraudulent trading \r\nactivity of one man,\r\n Stephen Humphries,\" said prosecution lawyer Martin Hicks. \r\n\r\n Humphries pleaded guilty to one count of fraudulent \r\ntrading. Judge Denis\r\n Levy sentenced him to three years and nine months in \r\nprison. \r\n\r\n Southwark Crown Court heard testimony that Humphries ran up \r\nthe\r\n losses by trading futures contracts in government bonds, \r\nand repeatedly\r\n lied to superiors about his trades. \r\n\r\n When worried colleagues left to summon the firm's senior \r\nbroker,\r\n Humphries fled the building. \r\n\r\n After the huge one-day loss, the company's creditor banks \r\nbalked and a\r\n financial regulator was called in. Sussex Futures \u0001) which \r\nemployed 70\r\n brokers \u0001) ceased trading three months later with losses of \r\n$3.4 million. \r\n\r\n The court was told that Humphries' trading losses began on \r\nthe morning of\r\n Aug. 6, wiping out two-thirds of his $25,000 trading \r\ndeposit by lunchtime.\r\n\r\n The situation worsened at 1:30 p.m., when U.S. economic \r\nfigures were\r\n released showing no increase in the unemployment rate. The \r\ndata made\r\n U.S. interest rates more likely to rise and reduced the \r\nvalue of\r\n fixed-interest investments such as British government \r\nbonds. \r\n\r\n Nonetheless, Humphries continued to buy, in quantities that \r\nexceeded his\r\n trading ceiling. Questioned by co-workers about the large \r\ntrades going\r\n through his account, Humphries said he was in the process \r\nof selling out. \r\n\r\n By the time he fled, he held more than 100 times his \r\ntrading limit in futures.\r\n\r\n \"In the course of an afternoon ... you ruined not only your \r\nown career, but\r\n the career of many others and you caused a prosperous \r\ncompany, Sussex\r\n Futures Limited, to go into liquidation, causing loss to \r\nthe company which\r\n trusted you and employed you,\" said the judge. \r\n\r\n Defense lawyer Simon Ward said Humphries had been under \r\nintense\r\n financial pressure and was \"deeply sorry.\" \r\n\r\n He had lost a previous job when a trading company he worked \r\nfor went\r\n under \u0001) also at the hands of a rogue trader. \r\n\r\n He had taken out large bank loans, amassed a substantial \r\ncredit-card debt\r\n and had borrowed from his father's life savings. He and his \r\npartner, with\r\n whom he had two children, had a third baby die, a blow that \r\naffected\r\n Humphries' judgment, Ward said. \r\n\r\n \"This is a tragic and very upsetting case,\" said Ward. \"He \r\nwas 24, under\r\n intense financial and personal pressure and, in effect, \r\nlost his head at the\r\n roulette table.\" \r\n\r\n , Copyright 2000 The Associated Press \r\n\r\n Back to the top",
+    "body_html_text": "",
+    "from_email": "",
+    "from_name": "John Arnold",
+    "to_emails": [],
+    "to_names": [
+      "Jennifer Fraser"
+    ],
+    "cc_emails": [],
+    "date_human": "2000-10-04 16:04:00 UTC",
+    "attachment_count": 0,
+    "body_length": 3414
+  },
+  {
+    "_source_zip": "edrm-enron-v2_arnold-j_xml.zip",
+    "_source_file": "native_000/3.19524.CB315NBX5FP5INRJDFHJOYGCSESIR1UPB.eml",
+    "_parse_error": "",
+    "message_id": "00000000F9FC6764E57EAC47838669ABFC56934AA4272100@PMZL01",
+    "from_": {
+      "display_name": "John Arnold",
+      "email": ""
+    },
+    "to": [
+      {
+        "display_name": "Jeannine Peaker",
+        "email": "jeannine.peaker@idrc.org"
+      }
+    ],
+    "cc": [],
+    "bcc": [],
+    "reply_to": [],
+    "subject": "RE: (no subject)",
+    "date": {
+      "raw": "Wed, 13 Sep 2000 00:30:00 -0700",
+      "iso8601": "2000-09-13T00:30:00-07:00",
+      "epoch": 968830200
+    },
+    "in_reply_to": "",
+    "references": [],
+    "x_zlid": "zl-edrm-enron-v2-arnold-j-10062.eml",
+    "x_folder": "sent mail",
+    "x_filename": "Jarnold.nsf",
+    "x_sdoc": "1070675",
+    "content_type": "text/plain",
+    "attachments": [],
+    "body_plain": "I am not who you think I am. I have never been in IDRC nor am I in the \r\nprofession.\r\nThx,\r\nJohn\r\n\r\n\r\n\r\n\r\nJeannine Peaker <jeannine.peaker@idrc.org> on 09/12/2000 02:09:32 PM\r\n\n\r\n\r\n\r\nWe are still showing you as an Active member of IDRC. Do you wish to resign\r\nfrom the membership?\r\n\r\n-----Original Message-----\r\n\n\r\n\r\nRemove me from your mailing list please.",
+    "body_html_text": "",
+    "from_email": "",
+    "from_name": "John Arnold",
+    "to_emails": [
+      "jeannine.peaker@idrc.org"
+    ],
+    "to_names": [
+      "Jeannine Peaker"
+    ],
+    "cc_emails": [],
+    "date_human": "2000-09-13 07:30:00 UTC",
+    "attachment_count": 0,
+    "body_length": 357
+  },
+  {
+    "_source_zip": "edrm-enron-v2_arnold-j_xml.zip",
+    "_source_file": "native_000/3.19525.BRZ2IIW0X113K1DPRQV0RG4LKHUC1TD5B.eml",
+    "_parse_error": "",
+    "message_id": "00000000F9FC6764E57EAC47838669ABFC56934A24362100@PMZL01",
+    "from_": {
+      "display_name": "John Arnold",
+      "email": ""
+    },
+    "to": [
+      {
+        "display_name": "Frank Hayden",
+        "email": ""
+      }
+    ],
+    "cc": [
+      {
+        "display_name": "Susan M Scott",
+        "email": ""
+      },
+      {
+        "display_name": "Dutch Quigley",
+        "email": ""
+      },
+      {
+        "display_name": "Jeffrey C Gossett",
+        "email": ""
+      }
+    ],
+    "bcc": [],
+    "reply_to": [],
+    "subject": "Re: Re Larry May - REVISED",
+    "date": {
+      "raw": "Fri, 14 Jul 2000 11:27:00 -0700",
+      "iso8601": "2000-07-14T11:27:00-07:00",
+      "epoch": 963599220
+    },
+    "in_reply_to": "",
+    "references": [],
+    "x_zlid": "zl-edrm-enron-v2-arnold-j-10063.eml",
+    "x_folder": "sent mail",
+    "x_filename": "Jarnold.nsf",
+    "x_sdoc": "1070791",
+    "content_type": "text/plain",
+    "attachments": [],
+    "body_plain": "Frank:\r\nSusan Scott, Larry's risk manager, will compile and send you a spreadsheet of \r\ntotal p&l minus new deal p&l since June 1. Can you review this data and \r\ncompare it to the respective VAR numbers for these dates. I think you will \r\nsee the VAR numbers way overestimate his p&l volatility.\r\nJohn\r\n\r\n\r\n \r\n Enron North America Corp.\r\n \r\n From: Frank Hayden @ ENRON 07/14/2000 05:17 PM\r\n \r\n\r\n\n\r\n\r\nJohn,\r\nI apologize for the delay in responding, I was in class today.\r\nWe are having difficulty backtesting Larry May's VaR. It looks as if during \r\nthe month of June, the book administor loaded the spreadsheets into ERMS but \r\nassigned multiple master deal ID's. (the code is \"NG-OPT-XL-PRC\")\r\nFor example Larry May is showing the following during the month of June: \r\nJune 1st $797 million dollars loss\r\nJune 2nd +192 million dollars made\r\nJune 5th $300 million dollars made... (etc..)\r\n\r\nThis problem makes it impossible to backtest....\r\n\r\nSecond, regarding a different approach, the immediate solution was the \r\nallocation of an additional $5 million dollars of VaR, thereby temporarily \r\nincreasing your limit to $45 million. This limit increase is in effect until \r\nJuly 26th. The game plan is that during this time period, a better solution \r\ncan be devised..... \r\n\r\nI hope this helps.\r\nThanks,\r\nFrank\r\n\r\n\r\n \r\n\r\n\r\n\r\nJohn Arnold@ECT\r\n07/14/2000 02:33 PM\r\n\n\r\n\n\r\nFrank:\r\nJust following up on two topics.\r\nOne: Larry May's book continues to run at a VAR of 2,500,00 despite the fact \r\nhis P&L is never close to that. Can you check that his exotics book \r\npositions are being picked up in his VAR calcs.\r\n\r\nSecond: Have you looked into applying a band-aid to the understating longer \r\nterm Vol problem until we change formulas?\r\n\r\nJohn",
+    "body_html_text": "",
+    "from_email": "",
+    "from_name": "John Arnold",
+    "to_emails": [],
+    "to_names": [
+      "Frank Hayden"
+    ],
+    "cc_emails": [],
+    "date_human": "2000-07-14 18:27:00 UTC",
+    "attachment_count": 0,
+    "body_length": 1737
+  },
+  {
+    "_source_zip": "edrm-enron-v2_arnold-j_xml.zip",
+    "_source_file": "native_000/3.19526.HDNFCNVOKVSP2JWMU5HUD5GWWG1F0N0SB.eml",
+    "_parse_error": "",
+    "message_id": "000000006D707FF633550144BBC9A5FD300D672E64B72100@PMZL01",
+    "from_": {
+      "display_name": "John Arnold",
+      "email": ""
+    },
+    "to": [
+      {
+        "display_name": "Barksdale  Melanie R.",
+        "email": "mbarksda@ems.jsc.nasa.gov"
+      }
+    ],
+    "cc": [],
+    "bcc": [],
+    "reply_to": [],
+    "subject": "RE: (no subject)",
+    "date": {
+      "raw": "Sun, 08 Oct 2000 07:01:00 -0700",
+      "iso8601": "2000-10-08T07:01:00-07:00",
+      "epoch": 971013660
+    },
+    "in_reply_to": "",
+    "references": [],
+    "x_zlid": "zl-edrm-enron-v2-arnold-j-10072.eml",
+    "x_folder": "sent mail",
+    "x_filename": "Jarnold.nsf",
+    "x_sdoc": "1074868",
+    "content_type": "text/plain",
+    "attachments": [],
+    "body_plain": "Please call me at 713 557 3330",
+    "body_html_text": "",
+    "from_email": "",
+    "from_name": "John Arnold",
+    "to_emails": [
+      "mbarksda@ems.jsc.nasa.gov"
+    ],
+    "to_names": [
+      "Barksdale  Melanie R."
+    ],
+    "cc_emails": [],
+    "date_human": "2000-10-08 14:01:00 UTC",
+    "attachment_count": 0,
+    "body_length": 30
+  },
+  {
+    "_source_zip": "edrm-enron-v2_arnold-j_xml.zip",
+    "_source_file": "native_000/3.19527.EKWFM01DOE11DHXL5V40PTUKBC4LDVS3B.eml",
+    "_parse_error": "",
+    "message_id": "000000006D707FF633550144BBC9A5FD300D672EE4B82100@PMZL01",
+    "from_": {
+      "display_name": "John Arnold",
+      "email": ""
+    },
+    "to": [
+      {
+        "display_name": "Jennifer Fraser",
+        "email": ""
+      }
+    ],
+    "cc": [],
+    "bcc": [],
+    "reply_to": [],
+    "subject": "Re:",
+    "date": {
+      "raw": "Wed, 04 Oct 2000 09:04:00 -0700",
+      "iso8601": "2000-10-04T09:04:00-07:00",
+      "epoch": 970675440
+    },
+    "in_reply_to": "",
+    "references": [],
+    "x_zlid": "zl-edrm-enron-v2-arnold-j-10073.eml",
+    "x_folder": "sent mail",
+    "x_filename": "Jarnold.nsf",
+    "x_sdoc": "1074880",
+    "content_type": "text/plain",
+    "attachments": [],
+    "body_plain": "Premonition?\r\n\r\n\r\n \r\n \r\n \r\n From: Jennifer Fraser 10/04/2000 03:01 PM\r\n \r\n\r\n\n\r\n\r\nthis could be you\r\n\r\nBritish Trader Sentenced to Prison \r\n\r\n By Jill Lawless\r\n Associated Press Writer\r\n Tuesday, Oct. 3, 2000; 2:07 p.m. EDT\r\n\r\n LONDON \u0001)\u0001) A futures trader who bet the wrong way on U.S.\r\n unemployment figures, and destroyed a company in 92 \r\nminutes, was\r\n sentenced Tuesday to more than three years in jail. \r\n\r\n \"The position got worse and he was just numb,\" a defense \r\nattorney said,\r\n comparing the debacle to a bad night at a roulette wheel. \r\n\r\n Stephen Humphries, 25, formerly a trader at Sussex Futures \r\nLtd., sank\r\n the company with losses of $1.1 million. \r\n\r\n \"During that afternoon of Friday, Aug. 6, 1999, during a \r\nperiod of one\r\n hour, 32 minutes, the company's hard-earned reputation and \r\nvalue was\r\n destroyed at a stroke ... by the fraudulent trading \r\nactivity of one man,\r\n Stephen Humphries,\" said prosecution lawyer Martin Hicks. \r\n\r\n Humphries pleaded guilty to one count of fraudulent \r\ntrading. Judge Denis\r\n Levy sentenced him to three years and nine months in \r\nprison. \r\n\r\n Southwark Crown Court heard testimony that Humphries ran up \r\nthe\r\n losses by trading futures contracts in government bonds, \r\nand repeatedly\r\n lied to superiors about his trades. \r\n\r\n When worried colleagues left to summon the firm's senior \r\nbroker,\r\n Humphries fled the building. \r\n\r\n After the huge one-day loss, the company's creditor banks \r\nbalked and a\r\n financial regulator was called in. Sussex Futures \u0001) which \r\nemployed 70\r\n brokers \u0001) ceased trading three months later with losses of \r\n$3.4 million. \r\n\r\n The court was told that Humphries' trading losses began on \r\nthe morning of\r\n Aug. 6, wiping out two-thirds of his $25,000 trading \r\ndeposit by lunchtime.\r\n\r\n The situation worsened at 1:30 p.m., when U.S. economic \r\nfigures were\r\n released showing no increase in the unemployment rate. The \r\ndata made\r\n U.S. interest rates more likely to rise and reduced the \r\nvalue of\r\n fixed-interest investments such as British government \r\nbonds. \r\n\r\n Nonetheless, Humphries continued to buy, in quantities that \r\nexceeded his\r\n trading ceiling. Questioned by co-workers about the large \r\ntrades going\r\n through his account, Humphries said he was in the process \r\nof selling out. \r\n\r\n By the time he fled, he held more than 100 times his \r\ntrading limit in futures.\r\n\r\n \"In the course of an afternoon ... you ruined not only your \r\nown career, but\r\n the career of many others and you caused a prosperous \r\ncompany, Sussex\r\n Futures Limited, to go into liquidation, causing loss to \r\nthe company which\r\n trusted you and employed you,\" said the judge. \r\n\r\n Defense lawyer Simon Ward said Humphries had been under \r\nintense\r\n financial pressure and was \"deeply sorry.\" \r\n\r\n He had lost a previous job when a trading company he worked \r\nfor went\r\n under \u0001) also at the hands of a rogue trader. \r\n\r\n He had taken out large bank loans, amassed a substantial \r\ncredit-card debt\r\n and had borrowed from his father's life savings. He and his \r\npartner, with\r\n whom he had two children, had a third baby die, a blow that \r\naffected\r\n Humphries' judgment, Ward said. \r\n\r\n \"This is a tragic and very upsetting case,\" said Ward. \"He \r\nwas 24, under\r\n intense financial and personal pressure and, in effect, \r\nlost his head at the\r\n roulette table.\" \r\n\r\n , Copyright 2000 The Associated Press \r\n\r\n Back to the top",
+    "body_html_text": "",
+    "from_email": "",
+    "from_name": "John Arnold",
+    "to_emails": [],
+    "to_names": [
+      "Jennifer Fraser"
+    ],
+    "cc_emails": [],
+    "date_human": "2000-10-04 16:04:00 UTC",
+    "attachment_count": 0,
+    "body_length": 3414
+  },
+  {
+    "_source_zip": "edrm-enron-v2_arnold-j_xml.zip",
+    "_source_file": "native_000/3.19528.CYH3K2YY5E3TS0NR0J5VVQKS4PEJA1SZA.eml",
+    "_parse_error": "",
+    "message_id": "000000006D707FF633550144BBC9A5FD300D672EC4C12100@PMZL01",
+    "from_": {
+      "display_name": "John Arnold",
+      "email": ""
+    },
+    "to": [
+      {
+        "display_name": "Jeannine Peaker",
+        "email": "jeannine.peaker@idrc.org"
+      }
+    ],
+    "cc": [],
+    "bcc": [],
+    "reply_to": [],
+    "subject": "RE: (no subject)",
+    "date": {
+      "raw": "Wed, 13 Sep 2000 00:30:00 -0700",
+      "iso8601": "2000-09-13T00:30:00-07:00",
+      "epoch": 968830200
+    },
+    "in_reply_to": "",
+    "references": [],
+    "x_zlid": "zl-edrm-enron-v2-arnold-j-10074.eml",
+    "x_folder": "sent mail",
+    "x_filename": "Jarnold.nsf",
+    "x_sdoc": "1074951",
+    "content_type": "text/plain",
+    "attachments": [],
+    "body_plain": "I am not who you think I am. I have never been in IDRC nor am I in the \r\nprofession.\r\nThx,\r\nJohn\r\n\r\n\r\n\r\n\r\nJeannine Peaker <jeannine.peaker@idrc.org> on 09/12/2000 02:09:32 PM\r\n\n\r\n\r\n\r\nWe are still showing you as an Active member of IDRC. Do you wish to resign\r\nfrom the membership?\r\n\r\n-----Original Message-----\r\n\n\r\n\r\nRemove me from your mailing list please.",
+    "body_html_text": "",
+    "from_email": "",
+    "from_name": "John Arnold",
+    "to_emails": [
+      "jeannine.peaker@idrc.org"
+    ],
+    "to_names": [
+      "Jeannine Peaker"
+    ],
+    "cc_emails": [],
+    "date_human": "2000-09-13 07:30:00 UTC",
+    "attachment_count": 0,
+    "body_length": 357
+  },
+  {
+    "_source_zip": "edrm-enron-v2_arnold-j_xml.zip",
+    "_source_file": "native_000/3.19529.LROUCBPWU1QCGBE3Q3UQR1DM1ME0POSUB.eml",
+    "_parse_error": "",
+    "message_id": "000000006D707FF633550144BBC9A5FD300D672E44D02100@PMZL01",
+    "from_": {
+      "display_name": "John Arnold",
+      "email": ""
+    },
+    "to": [
+      {
+        "display_name": "Frank Hayden",
+        "email": ""
+      }
+    ],
+    "cc": [
+      {
+        "display_name": "Susan M Scott",
+        "email": ""
+      },
+      {
+        "display_name": "Dutch Quigley",
+        "email": ""
+      },
+      {
+        "display_name": "Jeffrey C Gossett",
+        "email": ""
+      }
+    ],
+    "bcc": [],
+    "reply_to": [],
+    "subject": "Re: Re Larry May - REVISED",
+    "date": {
+      "raw": "Fri, 14 Jul 2000 11:27:00 -0700",
+      "iso8601": "2000-07-14T11:27:00-07:00",
+      "epoch": 963599220
+    },
+    "in_reply_to": "",
+    "references": [],
+    "x_zlid": "zl-edrm-enron-v2-arnold-j-10075.eml",
+    "x_folder": "sent mail",
+    "x_filename": "Jarnold.nsf",
+    "x_sdoc": "1075067",
+    "content_type": "text/plain",
+    "attachments": [],
+    "body_plain": "Frank:\r\nSusan Scott, Larry's risk manager, will compile and send you a spreadsheet of \r\ntotal p&l minus new deal p&l since June 1. Can you review this data and \r\ncompare it to the respective VAR numbers for these dates. I think you will \r\nsee the VAR numbers way overestimate his p&l volatility.\r\nJohn\r\n\r\n\r\n \r\n Enron North America Corp.\r\n \r\n From: Frank Hayden @ ENRON 07/14/2000 05:17 PM\r\n \r\n\r\n\n\r\n\r\nJohn,\r\nI apologize for the delay in responding, I was in class today.\r\nWe are having difficulty backtesting Larry May's VaR. It looks as if during \r\nthe month of June, the book administor loaded the spreadsheets into ERMS but \r\nassigned multiple master deal ID's. (the code is \"NG-OPT-XL-PRC\")\r\nFor example Larry May is showing the following during the month of June: \r\nJune 1st $797 million dollars loss\r\nJune 2nd +192 million dollars made\r\nJune 5th $300 million dollars made... (etc..)\r\n\r\nThis problem makes it impossible to backtest....\r\n\r\nSecond, regarding a different approach, the immediate solution was the \r\nallocation of an additional $5 million dollars of VaR, thereby temporarily \r\nincreasing your limit to $45 million. This limit increase is in effect until \r\nJuly 26th. The game plan is that during this time period, a better solution \r\ncan be devised..... \r\n\r\nI hope this helps.\r\nThanks,\r\nFrank\r\n\r\n\r\n \r\n\r\n\r\n\r\nJohn Arnold@ECT\r\n07/14/2000 02:33 PM\r\n\n\r\n\n\r\nFrank:\r\nJust following up on two topics.\r\nOne: Larry May's book continues to run at a VAR of 2,500,00 despite the fact \r\nhis P&L is never close to that. Can you check that his exotics book \r\npositions are being picked up in his VAR calcs.\r\n\r\nSecond: Have you looked into applying a band-aid to the understating longer \r\nterm Vol problem until we change formulas?\r\n\r\nJohn",
+    "body_html_text": "",
+    "from_email": "",
+    "from_name": "John Arnold",
+    "to_emails": [],
+    "to_names": [
+      "Frank Hayden"
+    ],
+    "cc_emails": [],
+    "date_human": "2000-07-14 18:27:00 UTC",
+    "attachment_count": 0,
+    "body_length": 1737
+  },
+  {
+    "_source_zip": "edrm-enron-v2_arnold-j_xml.zip",
+    "_source_file": "native_000/3.19530.GWTXL3KIH2LHFMSQMQJ0XUQOQ2TE3KSGA.eml",
+    "_parse_error": "",
+    "message_id": "00000000F9FC6764E57EAC47838669ABFC56934AC40B2100@PMZL01",
+    "from_": {
+      "display_name": "John Arnold",
+      "email": ""
+    },
+    "to": [],
+    "cc": [],
+    "bcc": [],
+    "reply_to": [],
+    "subject": "re:spreads",
+    "date": {
+      "raw": "Wed, 13 Dec 2000 13:09:00 -0800",
+      "iso8601": "2000-12-13T13:09:00-08:00",
+      "epoch": 976741740
+    },
+    "in_reply_to": "",
+    "references": [],
+    "x_zlid": "zl-edrm-enron-v2-arnold-j-4789.eml",
+    "x_folder": "sent mail",
+    "x_filename": "Jarnold.nsf",
+    "x_sdoc": "1070452",
+    "content_type": "text/plain",
+    "attachments": [],
+    "body_plain": "saw a lot of the bulls sell summer against length in front to mitigate \r\nmargins/absolute position limits/var. as these guys are taking off the \r\nfront, they are also buying back summer. el paso large buyer of next winter \r\ntoday taking off spreads. certainly a reason why the spreads were so strong \r\non the way up and such a piece now. really the only one left with any risk \r\npremium built in is h/j now. it was trading equivalent of 180 on access, \r\ndown 40+ from this morning. certainly if we are entering a period of bearish \r\nto neutral trade, h/j will get whacked. certainly understand the arguments \r\nfor h/j. if h settles $20, that spread is probably worth $10. H 20 call was \r\ntrading for 55 on monday. today it was 10/17. the market's view of \r\nprobability of h going crazy has certainly changed in past 48 hours and that \r\nhas to be reflected in h/j.\r\n\r\n\r\n\r\n\r\nslafontaine@globalp.com on 12/13/2000 04:15:51 PM\r\n\n\r\n\r\n\r\nmkt getting a little more bearish the back of winter i think-if we get another\r\ncold blast jan/feb mite move out. with oil moving down and march closer flat \r\npx\r\nwide to jan im not so bearish these sprds now-less bullish march april as \r\nwell.",
+    "body_html_text": "",
+    "from_email": "",
+    "from_name": "John Arnold",
+    "to_emails": [],
+    "to_names": [],
+    "cc_emails": [],
+    "date_human": "2000-12-13 21:09:00 UTC",
+    "attachment_count": 0,
+    "body_length": 1175
+  },
+  {
+    "_source_zip": "edrm-enron-v2_arnold-j_xml.zip",
+    "_source_file": "native_000/3.19531.DDYM53G1QATCM1LKWRTKN1NNKV1VN03ZA.eml",
+    "_parse_error": "",
+    "message_id": "00000000F9FC6764E57EAC47838669ABFC56934AE40B2100@PMZL01",
+    "from_": {
+      "display_name": "John Arnold",
+      "email": ""
+    },
+    "to": [
+      {
+        "display_name": "Jennifer White",
+        "email": "jenwhite7@zdnetonebox.com"
+      }
+    ],
+    "cc": [],
+    "bcc": [],
+    "reply_to": [],
+    "subject": "Re:",
+    "date": {
+      "raw": "Wed, 13 Dec 2000 06:35:00 -0800",
+      "iso8601": "2000-12-13T06:35:00-08:00",
+      "epoch": 976718100
+    },
+    "in_reply_to": "",
+    "references": [],
+    "x_zlid": "zl-edrm-enron-v2-arnold-j-4790.eml",
+    "x_folder": "sent mail",
+    "x_filename": "Jarnold.nsf",
+    "x_sdoc": "1070453",
+    "content_type": "text/plain",
+    "attachments": [],
+    "body_plain": "and they say it was purely coincidental the announcement came today.\r\n\r\n6 is fine. \r\n\r\n\r\n\r\n\r\n\"Jennifer White\" <jenwhite7@zdnetonebox.com> on 12/13/2000 01:18:41 PM\r\n\n\r\n\r\nHmmm... interesting news at Enron today. Should I plan to come to your\r\nplace around 6PM?\r\n\r\n\r\n___________________________________________________________________\r\nTo get your own FREE ZDNet Onebox - FREE voicemail, email, and fax,\r\nall in one place - sign up today at http://www.zdnetonebox.com",
+    "body_html_text": "",
+    "from_email": "",
+    "from_name": "John Arnold",
+    "to_emails": [
+      "jenwhite7@zdnetonebox.com"
+    ],
+    "to_names": [
+      "Jennifer White"
+    ],
+    "cc_emails": [],
+    "date_human": "2000-12-13 14:35:00 UTC",
+    "attachment_count": 0,
+    "body_length": 465
+  },
+  {
+    "_source_zip": "edrm-enron-v2_arnold-j_xml.zip",
+    "_source_file": "native_000/3.19532.MW4D0OKAGWPHNUN2LL0AW3MDTLW3KOPQA.eml",
+    "_parse_error": "",
+    "message_id": "00000000F9FC6764E57EAC47838669ABFC56934A040C2100@PMZL01",
+    "from_": {
+      "display_name": "John Arnold",
+      "email": ""
+    },
+    "to": [
+      {
+        "display_name": "Greg Whalley",
+        "email": ""
+      }
+    ],
+    "cc": [],
+    "bcc": [],
+    "reply_to": [],
+    "subject": "",
+    "date": {
+      "raw": "Wed, 13 Dec 2000 04:37:00 -0800",
+      "iso8601": "2000-12-13T04:37:00-08:00",
+      "epoch": 976711020
+    },
+    "in_reply_to": "",
+    "references": [],
+    "x_zlid": "zl-edrm-enron-v2-arnold-j-4791.eml",
+    "x_folder": "sent mail",
+    "x_filename": "Jarnold.nsf",
+    "x_sdoc": "1070454",
+    "content_type": "text/plain",
+    "attachments": [],
+    "body_plain": "remember when you said there is a reason they call them bear spreads?\r\n\r\nbring up a chart of f/g or g/h. \r\nf/g is tighter now than anytime since march 99 when ff1 was worth 2.50\r\n\r\n\r\namazing",
+    "body_html_text": "",
+    "from_email": "",
+    "from_name": "John Arnold",
+    "to_emails": [],
+    "to_names": [
+      "Greg Whalley"
+    ],
+    "cc_emails": [],
+    "date_human": "2000-12-13 12:37:00 UTC",
+    "attachment_count": 0,
+    "body_length": 190
+  },
+  {
+    "_source_zip": "edrm-enron-v2_arnold-j_xml.zip",
+    "_source_file": "native_000/3.19533.DC1PMT3UBYSQWPSGKNI4YLHOZRLIR2QDB.eml",
+    "_parse_error": "",
+    "message_id": "00000000F9FC6764E57EAC47838669ABFC56934A240C2100@PMZL01",
+    "from_": {
+      "display_name": "John Arnold",
+      "email": ""
+    },
+    "to": [
+      {
+        "display_name": "Sarah Wesner",
+        "email": ""
+      }
+    ],
+    "cc": [],
+    "bcc": [],
+    "reply_to": [],
+    "subject": "Re: EDF trades switched to ABN",
+    "date": {
+      "raw": "Tue, 12 Dec 2000 09:17:00 -0800",
+      "iso8601": "2000-12-12T09:17:00-08:00",
+      "epoch": 976641420
+    },
+    "in_reply_to": "",
+    "references": [],
+    "x_zlid": "zl-edrm-enron-v2-arnold-j-4792.eml",
+    "x_folder": "sent mail",
+    "x_filename": "Jarnold.nsf",
+    "x_sdoc": "1070455",
+    "content_type": "text/plain",
+    "attachments": [],
+    "body_plain": "come by whenever\r\n\r\n\r\n\r\n\r\nSarah Wesner@ENRON\r\n12/12/2000 01:31 PM\r\n\n\r\nJohn - I need to talk to you about this, are you free today? Sarah",
+    "body_html_text": "",
+    "from_email": "",
+    "from_name": "John Arnold",
+    "to_emails": [],
+    "to_names": [
+      "Sarah Wesner"
+    ],
+    "cc_emails": [],
+    "date_human": "2000-12-12 17:17:00 UTC",
+    "attachment_count": 0,
+    "body_length": 136
+  },
+  {
+    "_source_zip": "edrm-enron-v2_arnold-j_xml.zip",
+    "_source_file": "native_000/3.19534.NRUTRBBZOHJXH20PWEV52BV5KDHQJJ5UA.eml",
+    "_parse_error": "",
+    "message_id": "00000000F9FC6764E57EAC47838669ABFC56934A440C2100@PMZL01",
+    "from_": {
+      "display_name": "John Arnold",
+      "email": ""
+    },
+    "to": [
+      {
+        "display_name": "Ina Rangel",
+        "email": ""
+      }
+    ],
+    "cc": [],
+    "bcc": [],
+    "reply_to": [],
+    "subject": "Subscription",
+    "date": {
+      "raw": "Tue, 12 Dec 2000 09:15:00 -0800",
+      "iso8601": "2000-12-12T09:15:00-08:00",
+      "epoch": 976641300
+    },
+    "in_reply_to": "",
+    "references": [],
+    "x_zlid": "zl-edrm-enron-v2-arnold-j-4793.eml",
+    "x_folder": "sent mail",
+    "x_filename": "Jarnold.nsf",
+    "x_sdoc": "1070456",
+    "content_type": "text/plain",
+    "attachments": [],
+    "body_plain": "---------------------- Forwarded by John Arnold/HOU/ECT on 12/12/2000 05:15 \r\nPM ---------------------------\r\n \r\n Enron North America Corp.\r\n \r\n From: Stephanie E Taylor 12/12/2000 05:10 PM\r\n \r\n\r\n\n\r\n\r\nDear John,\r\n\r\nWe are trying to get all subscriptions managed through eSource on a December \r\nto December rotation. Your subscription to Energy & Power Risk Management \r\nwill expire September, 2001. The prorated subscription cost for October - \r\nDecember, 2001 will be:\r\n\r\n Reg. Subscription Cost With Corp. Discount\r\nEnergy & Power Risk Management $93.75 $79.69\r\n\r\nIf you wish to renew this, we will be happy to take care of this for you. We \r\nwould appreciate your responding by December 18th. Please include your \r\nCompany and Cost Center numbers with your renewal. \r\n\r\nThank You,\r\nStephanie E. Taylor\r\neSource\r\nHouston\r\n713-345-7928",
+    "body_html_text": "",
+    "from_email": "",
+    "from_name": "John Arnold",
+    "to_emails": [],
+    "to_names": [
+      "Ina Rangel"
+    ],
+    "cc_emails": [],
+    "date_human": "2000-12-12 17:15:00 UTC",
+    "attachment_count": 0,
+    "body_length": 836
+  },
+  {
+    "_source_zip": "edrm-enron-v2_arnold-j_xml.zip",
+    "_source_file": "native_000/3.19535.OXQZV0MPGXWAIPK23NSZOEUXPZP5MUASB.eml",
+    "_parse_error": "",
+    "message_id": "00000000F9FC6764E57EAC47838669ABFC56934AA4172100@PMZL01",
+    "from_": {
+      "display_name": "John Arnold",
+      "email": ""
+    },
+    "to": [
+      {
+        "display_name": "Jennifer Shipos",
+        "email": ""
+      }
+    ],
+    "cc": [],
+    "bcc": [],
+    "reply_to": [],
+    "subject": "Re:",
+    "date": {
+      "raw": "Fri, 20 Oct 2000 08:25:00 -0700",
+      "iso8601": "2000-10-20T08:25:00-07:00",
+      "epoch": 972055500
+    },
+    "in_reply_to": "",
+    "references": [],
+    "x_zlid": "zl-edrm-enron-v2-arnold-j-4882.eml",
+    "x_folder": "sent mail",
+    "x_filename": "Jarnold.nsf",
+    "x_sdoc": "1070547",
+    "content_type": "text/plain",
+    "attachments": [],
+    "body_plain": "6 months severence minus any errors\r\n\r\n\r\n\r\n\r\nJennifer Shipos\r\n10/20/2000 03:22 PM\r\n\n\r\nHow about 6 months severance? Do you think you can work that out for me?",
+    "body_html_text": "",
+    "from_email": "",
+    "from_name": "John Arnold",
+    "to_emails": [],
+    "to_names": [
+      "Jennifer Shipos"
+    ],
+    "cc_emails": [],
+    "date_human": "2000-10-20 15:25:00 UTC",
+    "attachment_count": 0,
+    "body_length": 158
+  },
+  {
+    "_source_zip": "edrm-enron-v2_arnold-j_xml.zip",
+    "_source_file": "native_000/3.19536.B3WWW3JJJORTEUIB2SVXS1VMDA4J0T2AB.eml",
+    "_parse_error": "",
+    "message_id": "00000000F9FC6764E57EAC47838669ABFC56934AC4172100@PMZL01",
+    "from_": {
+      "display_name": "John Arnold",
+      "email": ""
+    },
+    "to": [
+      {
+        "display_name": "John J Lavorato",
+        "email": ""
+      }
+    ],
+    "cc": [],
+    "bcc": [],
+    "reply_to": [],
+    "subject": "",
+    "date": {
+      "raw": "Thu, 19 Oct 2000 02:13:00 -0700",
+      "iso8601": "2000-10-19T02:13:00-07:00",
+      "epoch": 971946780
+    },
+    "in_reply_to": "",
+    "references": [],
+    "x_zlid": "zl-edrm-enron-v2-arnold-j-4883.eml",
+    "x_folder": "sent mail",
+    "x_filename": "Jarnold.nsf",
+    "x_sdoc": "1070548",
+    "content_type": "text/plain",
+    "attachments": [],
+    "body_plain": "if only i didn't have a position today I'd be ok",
+    "body_html_text": "",
+    "from_email": "",
+    "from_name": "John Arnold",
+    "to_emails": [],
+    "to_names": [
+      "John J Lavorato"
+    ],
+    "cc_emails": [],
+    "date_human": "2000-10-19 09:13:00 UTC",
+    "attachment_count": 0,
+    "body_length": 48
+  },
+  {
+    "_source_zip": "edrm-enron-v2_arnold-j_xml.zip",
+    "_source_file": "native_000/3.19537.BQITSC0UTK2OV4SHMVRNHYUWBLPHSK4KA.eml",
+    "_parse_error": "",
+    "message_id": "00000000F9FC6764E57EAC47838669ABFC56934AE4172100@PMZL01",
+    "from_": {
+      "display_name": "John Arnold",
+      "email": ""
+    },
+    "to": [
+      {
+        "display_name": "Jennifer White",
+        "email": "jenwhite7@zdnetonebox.com"
+      }
+    ],
+    "cc": [],
+    "bcc": [],
+    "reply_to": [],
+    "subject": "Re: Look at what I found",
+    "date": {
+      "raw": "Thu, 19 Oct 2000 01:01:00 -0700",
+      "iso8601": "2000-10-19T01:01:00-07:00",
+      "epoch": 971942460
+    },
+    "in_reply_to": "",
+    "references": [],
+    "x_zlid": "zl-edrm-enron-v2-arnold-j-4884.eml",
+    "x_folder": "sent mail",
+    "x_filename": "Jarnold.nsf",
+    "x_sdoc": "1070549",
+    "content_type": "text/plain",
+    "attachments": [],
+    "body_plain": "^think you're pretty clever, don't you?\r\n\r\n\r\n\r\n\r\n\"Jennifer White\" <jenwhite7@zdnetonebox.com> on 10/18/2000 04:03:59 PM\r\n\n\r\n\r\nhttp://www.fortune.com/fortune/fastest/stories/0,7127,CS",
+    "body_html_text": "",
+    "from_email": "",
+    "from_name": "John Arnold",
+    "to_emails": [
+      "jenwhite7@zdnetonebox.com"
+    ],
+    "to_names": [
+      "Jennifer White"
+    ],
+    "cc_emails": [],
+    "date_human": "2000-10-19 08:01:00 UTC",
+    "attachment_count": 0,
+    "body_length": 182
+  },
+  {
+    "_source_zip": "edrm-enron-v2_arnold-j_xml.zip",
+    "_source_file": "native_000/3.19538.BCAA4LSBKZJI13AJKI10FZZ0G5S45J5XB.eml",
+    "_parse_error": "",
+    "message_id": "00000000F9FC6764E57EAC47838669ABFC56934A04182100@PMZL01",
+    "from_": {
+      "display_name": "John Arnold",
+      "email": ""
+    },
+    "to": [
+      {
+        "display_name": "Rajib Saha",
+        "email": ""
+      }
+    ],
+    "cc": [],
+    "bcc": [],
+    "reply_to": [],
+    "subject": "",
+    "date": {
+      "raw": "Thu, 19 Oct 2000 00:59:00 -0700",
+      "iso8601": "2000-10-19T00:59:00-07:00",
+      "epoch": 971942340
+    },
+    "in_reply_to": "",
+    "references": [],
+    "x_zlid": "zl-edrm-enron-v2-arnold-j-4885.eml",
+    "x_folder": "sent mail",
+    "x_filename": "Jarnold.nsf",
+    "x_sdoc": "1070550",
+    "content_type": "text/plain",
+    "attachments": [],
+    "body_plain": "rajib:\r\nThe following are my bids for the asian option:\r\nGQ 1 : .41\r\nGQ 2 : .63\r\nGQ 3 : .57",
+    "body_html_text": "",
+    "from_email": "",
+    "from_name": "John Arnold",
+    "to_emails": [],
+    "to_names": [
+      "Rajib Saha"
+    ],
+    "cc_emails": [],
+    "date_human": "2000-10-19 07:59:00 UTC",
+    "attachment_count": 0,
+    "body_length": 91
+  },
+  {
+    "_source_zip": "edrm-enron-v2_arnold-j_xml.zip",
+    "_source_file": "native_000/3.19539.HURHFIJR3QB3F1H0P43C5VXIS3YMGFUPA.eml",
+    "_parse_error": "",
+    "message_id": "00000000F9FC6764E57EAC47838669ABFC56934AC41C2100@PMZL01",
+    "from_": {
+      "display_name": "John Arnold",
+      "email": ""
+    },
+    "to": [
+      {
+        "display_name": "John Griffith",
+        "email": ""
+      }
+    ],
+    "cc": [],
+    "bcc": [],
+    "reply_to": [],
+    "subject": "",
+    "date": {
+      "raw": "Mon, 09 Oct 2000 08:09:00 -0700",
+      "iso8601": "2000-10-09T08:09:00-07:00",
+      "epoch": 971104140
+    },
+    "in_reply_to": "",
+    "references": [],
+    "x_zlid": "zl-edrm-enron-v2-arnold-j-4922.eml",
+    "x_folder": "sent mail",
+    "x_filename": "Jarnold.nsf",
+    "x_sdoc": "1070588",
+    "content_type": "text/plain",
+    "attachments": [],
+    "body_plain": "John:\r\nPlease call Lavorato's secretary, Kim, and schedule a time to talk with John \r\nASAP.\r\nThanks,\r\nJohn",
+    "body_html_text": "",
+    "from_email": "",
+    "from_name": "John Arnold",
+    "to_emails": [],
+    "to_names": [
+      "John Griffith"
+    ],
+    "cc_emails": [],
+    "date_human": "2000-10-09 15:09:00 UTC",
+    "attachment_count": 0,
+    "body_length": 106
+  },
+  {
+    "_source_zip": "edrm-enron-v2_arnold-j_xml.zip",
+    "_source_file": "native_000/3.19540.GTAIXGHAPAQQKH2R3HVQKAKKD3NGLANEB.eml",
+    "_parse_error": "",
+    "message_id": "00000000F9FC6764E57EAC47838669ABFC56934AE41C2100@PMZL01",
+    "from_": {
+      "display_name": "John Arnold",
+      "email": ""
+    },
+    "to": [
+      {
+        "display_name": "Jennifer Burns",
+        "email": ""
+      }
+    ],
+    "cc": [],
+    "bcc": [],
+    "reply_to": [],
+    "subject": "Re: Hmmmmm........",
+    "date": {
+      "raw": "Mon, 09 Oct 2000 04:23:00 -0700",
+      "iso8601": "2000-10-09T04:23:00-07:00",
+      "epoch": 971090580
+    },
+    "in_reply_to": "",
+    "references": [],
+    "x_zlid": "zl-edrm-enron-v2-arnold-j-4923.eml",
+    "x_folder": "sent mail",
+    "x_filename": "Jarnold.nsf",
+    "x_sdoc": "1070589",
+    "content_type": "text/plain",
+    "attachments": [],
+    "body_plain": "Yea, I'm picking up 2 tix today....hopefully.\r\nJohn\r\n\r\n\r\n\r\nJennifer Burns\r\n\r\n10/09/2000 10:38 AM\r\n\r\n\n\r\nJ. Arnold-\r\n\r\nHey - It's me! Any luck with the tickets????? Just curious if there any way \r\nI can get four tickets instead of two? I know I'm asking alot but I really \r\nappreciate it. You know how much I love the Counting Crows and last time \r\nthey were in town someone was going to take me but the plans fell \r\nthrough..........Thanks!!!!!!!\r\n\r\nJennifer",
+    "body_html_text": "",
+    "from_email": "",
+    "from_name": "John Arnold",
+    "to_emails": [],
+    "to_names": [
+      "Jennifer Burns"
+    ],
+    "cc_emails": [],
+    "date_human": "2000-10-09 11:23:00 UTC",
+    "attachment_count": 0,
+    "body_length": 457
+  },
+  {
+    "_source_zip": "edrm-enron-v2_arnold-j_xml.zip",
+    "_source_file": "native_000/3.19541.MZSCMST4MFSJUMSXW54QHGYSREBGRGJ3A.eml",
+    "_parse_error": "",
+    "message_id": "00000000F9FC6764E57EAC47838669ABFC56934A041D2100@PMZL01",
+    "from_": {
+      "display_name": "John Arnold",
+      "email": ""
+    },
+    "to": [
+      {
+        "display_name": "Kevin M Presto",
+        "email": ""
+      }
+    ],
+    "cc": [],
+    "bcc": [],
+    "reply_to": [],
+    "subject": "Re:",
+    "date": {
+      "raw": "Sun, 08 Oct 2000 07:07:00 -0700",
+      "iso8601": "2000-10-08T07:07:00-07:00",
+      "epoch": 971014020
+    },
+    "in_reply_to": "",
+    "references": [],
+    "x_zlid": "zl-edrm-enron-v2-arnold-j-4924.eml",
+    "x_folder": "sent mail",
+    "x_filename": "Jarnold.nsf",
+    "x_sdoc": "1070590",
+    "content_type": "text/plain",
+    "attachments": [],
+    "body_plain": "I was long 4000 X @ 4902, then I switched it from X to F at the same price. \r\nI switched it at 5000, but it puts me into the F at a price basis of 4902. \r\nSorry for the confusion. \r\n\r\n\r\n \r\n Enron North America Corp.\r\n \r\n From: Kevin M Presto 10/05/2000 10:12 AM\r\n \r\n\r\n\n\r\nMy book indicates you have 4000F (Jan 01) at $5.00.\r\n---------------------- Forwarded by Kevin M Presto/HOU/ECT on 10/05/2000 \r\n09:41 AM ---------------------------\r\n \r\n Enron North America Corp.\r\n \r\n From: Jenny Latham 10/05/2000 09:23 AM\r\n \r\n\r\n\n\r\nHe has 4000F (Jan01) in your book at 5000. \r\n\r\n\r\n \r\n Enron North America Corp.\r\n \r\n From: Kevin M Presto 10/05/2000 08:30 AM\r\n \r\n\r\n\n\r\nPlease confirm Arnold's position by sending me an e-mail.\r\n---------------------- Forwarded by Kevin M Presto/HOU/ECT on 10/05/2000 \r\n08:13 AM ---------------------------\r\n\r\n\r\nJohn Arnold\r\n10/04/2000 04:01 PM\r\n\n\r\nHey:\r\nI just want to confirm the trades I have in your book.\r\nTrade #1. I sell 4000 X @ 4652\r\n\r\nTrade #2. I buy 4000 X @ 4652\r\n I sell 4000 X @ 4902\r\n\r\nTrade #3 I buy 4000 X @ 5000\r\n I sell 4000 F @ 5000\r\n\r\n\r\nNet result: I have 4000 F in your book @ 4902.\r\nThanks, \r\nJohn",
+    "body_html_text": "",
+    "from_email": "",
+    "from_name": "John Arnold",
+    "to_emails": [],
+    "to_names": [
+      "Kevin M Presto"
+    ],
+    "cc_emails": [],
+    "date_human": "2000-10-08 14:07:00 UTC",
+    "attachment_count": 0,
+    "body_length": 1138
+  }
+]
